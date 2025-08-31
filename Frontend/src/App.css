@@ -1,0 +1,497 @@
+/* General Body & Root Styles */
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  background-color: #F8F8F8; /* Soft Cream for light mode */
+  color: #333333; /* Charcoal for light mode text */
+  transition: background-color 0.3s ease, color 0.3s ease; /* Smooth transition for dark mode toggle */
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+main {
+  min-height: 81vh;
+}
+
+/* --- Global Elements & Placeholders for Consistency --- */
+
+/* Navbar */
+.navbar-custom {
+  background-color: #FFFFFF; /* White navbar background */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  padding: 15px 0;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.navbar-brand {
+  color: #333333;
+  font-weight: 700;
+  font-size: 1.5em;
+}
+
+.nav-link {
+  color: #6B7280;
+  margin-left: 20px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #00A7B0;
+  text-decoration: none;
+}
+
+/* Form Controls (Inputs, Textareas, Selects) */
+.form-control-custom,
+.form-control {
+  border-radius: 5px;
+  border: 1px solid #E0E0E0;
+  padding: 8px 12px;
+  color: #333333;
+  background-color: #FFFFFF;
+  font-weight: 400;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #00A7B0;
+  box-shadow: 0 0 0 0.2rem rgba(0, 167, 176, 0.25);
+  outline: none;
+}
+
+/* Buttons */
+.btn-primary-accent,
+.btn-search,
+.button,
+.emailbutton {
+  background-color: #00A7B0; /* Warm Teal */
+  border-color: #00A7B0;
+  color: #FFFFFF;
+  padding: 8px 20px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary-accent:hover,
+.btn-search:hover,
+.button:hover,
+.emailbutton:hover {
+  background-color: #008D96; /* Slightly darker teal on hover */
+  border-color: #008D96;
+  color: #FFFFFF;
+}
+
+/* Other specific buttons/elements from your original CSS */
+.name-label {
+  background-color: #00A7B0; /* Warm Teal */
+  display: inline-block;
+  padding: 0.5rem 0.8rem;
+  color: #FFFFFF;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+h3 {
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+/* Product card/listing specific styles */
+.borderaround, .card { /* Added .card to target react-bootstrap Card components too */
+  border: 1px solid #E0E0E0; /* Light gray border */
+  border-radius: 8px;
+  max-height: 500px;
+  margin-top: 1rem;
+  overflow: hidden;
+  background-color: #FFFFFF; /* White background for cards */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.imagehover {
+  border: none;
+}
+
+.details {
+  padding: 0.5rem 1rem;
+  background: #00A7B0; /* Warm Teal */
+  margin-left: -15px;
+  margin-right: -16px;
+  color: #FFFFFF;
+  font-weight: 600;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.text-area1 {
+  margin:0px -15px;
+  background: #00A7B0; /* Warm Teal */
+  color: #FFFFFF;
+  padding-left: 15px;
+  margin-bottom: 3px;
+  font-weight: 600;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Icons */
+.fa-info {
+  color: #FFC107; /* Amber for info */
+}
+
+.fa-mobile-alt {
+  color: #28A745; /* Green for phone */
+}
+
+.fa-times {
+  color: #DC3545; /* Red for close */
+}
+
+.fa-phone {
+  color: #00A7B0; /* Warm Teal */
+  padding: 0;
+  padding-bottom: 0.5rem;
+  font-size: 1.1em;
+  transition: color 0.3s ease;
+}
+.fa-envelope-square {
+  color: #00A7B0; /* Warm Teal */
+  padding: 0;
+  padding-bottom: 0.5rem;
+  font-size: 1.1em;
+  transition: color 0.3s ease;
+}
+
+/* Miscellaneous */
+img {
+  margin: auto;
+  width: 200px;
+  height: 220px;
+  object-fit: contain;
+}
+
+.carousel img {
+  height: 350px;
+  padding: 3px;
+  margin-left: auto;
+  margin-right: auto;
+  object-fit: contain;
+}
+
+.description {
+  max-height: 300px;
+  margin-top: 10px;
+  transition: background-color 0.3s ease, color 0.3s ease; /* For dark mode */
+}
+
+.description p {
+  line-height: 1.7;
+}
+
+.space {
+  margin-left: 1.5rem;
+}
+
+li {
+  list-style: none;
+  margin-bottom: 3px;
+}
+
+.setheight {
+  max-height: 160px;
+}
+
+@media screen and (max-width: 700px) {
+  .setheight {
+    max-height: 400px;
+  }
+}
+
+.product ul li {
+  margin-left: -50px;
+}
+
+.underlined {
+  text-decoration: underline;
+}
+
+.underlined1 span {
+  padding: 0.5rem 0.8rem; /* Adjusted padding for better look */
+  margin-left: 5px;
+  border-radius: 6px; /* Consistent border-radius */
+  color: #FFFFFF;
+  background-color: #6B7280; /* Medium Gray for these labels */
+  font-weight: 500;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.formAround {
+  border: 1px solid #E0E0E0;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.marginshift li {
+  margin-left: -40px;
+}
+
+.text-area {
+  background: #F0F2F5; /* Light Gray for general text areas/backgrounds */
+  padding: 15px;
+  border-radius: 8px;
+  color: #333333;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.text-area3 {
+  padding-bottom: 3px;
+}
+
+.cancel {
+  border: none;
+  background: none;
+}
+
+.review {
+  font-style: italic;
+  margin-left: 12px;
+  font-size: 11px;
+  color: #6B7280;
+  transition: color 0.3s ease;
+}
+.comment {
+  font-size: 13px;
+  margin-left: 5px;
+  color: #333333;
+  transition: color 0.3s ease;
+}
+
+.textcolor {
+  color: #FFFFFF;
+}
+
+.paginate {
+  justify-content: center;
+}
+
+.slanted {
+  font-style: italic;
+}
+
+.more-info {
+  margin-right: .5rem;
+  margin-left: .9rem;
+}
+
+/* --- ABOUT US PAGE SPECIFIC STYLES (Refined) --- */
+
+.aboutbody {
+  background-color: #F8F8F8; /* Soft Cream background, matching body */
+  padding: 60px 0;
+  min-height: calc(100vh - var(--navbar-height, 60px) - var(--footer-height, 50px));
+  color: #333333;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.aboutpage,
+.aboutpage1 {
+  border: none;
+  background-color: #FFFFFF; /* White background for content cards */
+  padding: 40px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
+}
+
+/* Headings within About Us */
+.aboutpage h1,
+.aboutpage1 h1 {
+  color: #333333;
+  font-size: 2.5em;
+  margin-bottom: 25px;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+/* Paragraphs within About Us */
+.aboutpage p,
+.aboutpage1 p {
+  color: #333333;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  font-size: 1.05em;
+  transition: color 0.3s ease;
+}
+
+/* Sub-heading in About Us */
+.aboutpage1 h3 {
+  color: #333333;
+  font-size: 1.7em;
+  margin-top: 35px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+/* --- DARK MODE STYLES (Enhanced for "Modern & Welcoming" Palette) --- */
+
+body.dark {
+  background: #1A1A1A; /* Deeper, rich dark background for the body */
+  color: #E0E0E0; /* Lighter text for main content */
+}
+
+body.dark .navbar-custom,
+body.dark .footer,
+body.dark .details,
+body.dark .text-area1 { /* Grouped elements that should have same dark background */
+  background: #282828 !important; /* Darker grey for navbar, footer, and highlighted bars */
+  color: #E0E0E0 !important;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4) !important; /* More prominent, diffuse dark shadow */
+  border: none !important; /* Ensure no unwanted borders from light mode */
+}
+
+body.dark .aboutpage,
+body.dark .aboutpage1,
+body.dark .card,
+body.dark .borderaround,
+body.dark .formAround { /* Card-like elements */
+  background: #282828 !important; /* Consistent dark background for cards/containers */
+  color: #E0E0E0 !important;
+  border: 1px solid #4A4A4A !important; /* Subtle, darker border for definition */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4) !important;
+}
+
+/* Text colors in Dark Mode */
+body.dark .navbar-brand,
+body.dark h1, body.dark h3,
+body.dark p,
+body.dark .comment { /* Main text colors */
+  color: #F0F0F0 !important; /* Slightly brighter white for main headings/paragraphs */
+}
+
+body.dark .nav-link,
+body.dark label,
+body.dark .form-label,
+body.dark .review { /* Secondary text colors */
+  color: #A0A0A0 !important; /* Muted gray for secondary text */
+}
+
+/* Form Control in Dark Mode */
+body.dark input,
+body.dark textarea,
+body.dark select,
+body.dark .form-control {
+  background: #333333 !important; /* Dark input fields */
+  color: #F0F0F0 !important;
+  border: 1px solid #5A5A5A !important; /* Clearer border */
+  box-shadow: none !important;
+}
+
+body.dark input::placeholder,
+body.dark textarea::placeholder {
+  color: #888888 !important; /* Darker placeholders */
+  opacity: 1;
+}
+
+/* Buttons in Dark Mode */
+body.dark .btn-primary-accent,
+body.dark .btn-search,
+body.dark .button,
+body.dark .emailbutton {
+  background: #008D96 !important; /* Slightly darker teal for buttons to match dark bg */
+  border-color: #008D96 !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3) !important;
+}
+
+body.dark .btn-primary-accent:hover,
+body.dark .btn-search:hover,
+body.dark .button:hover,
+body.dark .emailbutton:hover {
+  background: #00A7B0 !important; /* Original teal on hover for a subtle pop */
+  border-color: #00A7B0 !important;
+}
+
+body.dark .btn:disabled,
+body.dark .btn[disabled] {
+  background: #4A4A4A !important;
+  color: #888888 !important;
+}
+
+/* Specific Element Overrides in Dark Mode */
+body.dark .name-label {
+  background-color: #008D96 !important; /* Darker teal for labels in dark mode */
+  color: #FFFFFF !important;
+}
+
+body.dark .table { /* Assuming table would appear in dark mode */
+  background: #282828;
+  color: #E0E0E0;
+}
+
+body.dark .description {
+  background: #282828 !important; /* Ensure description container matches card background */
+  color: #E0E0E0 !important;
+  border: none !important;
+}
+
+body.dark .imagehover {
+  border: 1px solid #4A4A4A !important;
+}
+
+body.dark .text-area { /* General text area */
+  background: #333333 !important; /* Darker background */
+  color: #E0E0E0 !important;
+}
+
+body.dark .underlined1 span {
+  background-color: #5A5A5A !important; /* Darker gray for labels in dark mode */
+  color: #E0E0E0 !important;
+}
+
+body.dark .modal-content {
+  background: #282828 !important;
+  color: #E0E0E0 !important;
+  border: 1px solid #4A4A4A !important;
+}
+
+/* Icon colors in Dark Mode */
+body.dark .fa-info {
+  color: #FFDD66 !important; /* Brighter amber for visibility */
+}
+body.dark .fa-mobile-alt {
+  color: #4CAF50 !important; /* Keep green vibrant */
+}
+body.dark .fa-times {
+  color: #FF6666 !important; /* Brighter red for visibility */
+}
+
+/* About Us specific icons and links in dark mode */
+body.dark .fa-phone,
+body.dark .fa-envelope-square,
+body.dark .aboutpage1 a {
+  color: #00D0DB !important; /* Slightly brighter teal to pop against dark background */
+}
+
+body.dark .aboutpage1 a:hover {
+  color: #00A7B0 !important; /* Original teal on hover */
+}
+
+body.dark .product-tag {
+  background-color: #008D96 !important; /* Darker teal for tags in dark mode */
+  color: #FFFFFF !important;
+}
+
+/* Add more selectors for your custom components as needed */
